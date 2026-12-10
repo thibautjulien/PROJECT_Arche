@@ -118,6 +118,15 @@ public class JwtUtils {
     }
 
     /**
+     * Vérifie que le token est un refresh token.
+     * @param token JWT
+     * @return true si le claim "type" vaut "refresh"
+     */
+    public boolean isRefreshToken(String token) {
+        return "refresh".equals(parseToken(token).get("type", String.class));
+    }
+
+    /**
      * Reconstruit l'utilisateur connecté à partir du token.
      * @param token JWT
      * @return UserContext avec id, email et rôle
