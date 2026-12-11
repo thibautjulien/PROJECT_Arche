@@ -22,3 +22,8 @@ jwt:
   secret: ${JWT_SECRET}
   accessTokenValidity: 900       # 15 min (en secondes, JwtUtils multiplie par 1000)
   refreshTokenValidity: 604800   # 7 jours (en secondes)
+
+app:
+  admin:
+    email: ${ADMIN_EMAIL}
+    password: ${ADMIN_PASSWORD}
