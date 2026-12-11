@@ -24,7 +24,7 @@ public record SpeciesRequest(
 ) {
     public Species toSpecies() {
         Species species = new Species();
-        species.setCommonName(commonName);
+        species.setCommonName(commonName.trim());
         species.setScientificName(scientificName);
         species.setDiet(diet);
         species.setDangerous(dangerous);
